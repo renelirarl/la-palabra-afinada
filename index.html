@@ -58,9 +58,6 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
-  <link rel="manifest" href="./manifest.json" />
-  <link rel="apple-touch-icon" href="./icon-192.jpg" />
-  <meta name="theme-color" content="#050D0A" />
 </head>
 <body class="bg-parchment text-ink dark:bg-night dark:text-white min-h-screen transition-colors duration-200 pb-20 md:pb-10">
 
@@ -538,12 +535,12 @@
     // ---------- Data: Public Domain Devotionals ----------
     const DEVOTIONALS = [
       {
-        id: 'spurgeon',
-        short: 'Spurgeon',
+        id: 'spurgeon-1',
+        short: 'Día 1 · Spurgeon',
         author: 'Charles H. Spurgeon (1834–1892)',
-        work: 'Mañana y Tarde · Adaptación libre de texto en dominio público',
+        work: 'Mañana y Tarde · Adaptación propia de temas en dominio público',
         title: 'El Pastor que no nos deja faltar nada',
-        verse: '“Jehová es mi pastor; nada me faltará.” — Salmos 23:1 (RV 1865)',
+        verse: '“JEHOVÁ es mi pastor; nada me faltará.” — Salmos 23:1 (RV 1865)',
         paragraphs: [
           'Es una declaración serena, pero inmensa. No dice “Jehová era mi pastor ayer” ni “lo será cuando todo se arregle”, sino “es mi pastor” ahora mismo, en medio de las cargas del día.',
           'Cuando el alma reconoce que el Señor guía sus pasos, el temor ante el mañana pierde su fuerza. Quien cuida del rebaño conoce tanto las aguas de reposo como los valles oscuros, y no abandona a sus ovejas en ningún tramo del camino.',
@@ -552,24 +549,24 @@
         license: 'Obra original de Charles H. Spurgeon (fallecido en 1892) — Dominio público.'
       },
       {
-        id: 'henry',
-        short: 'Matthew Henry',
+        id: 'henry-2',
+        short: 'Día 2 · Henry',
         author: 'Matthew Henry (1662–1714)',
-        work: 'Meditaciones sobre la Escritura · Dominio público',
+        work: 'Meditaciones sobre la Escritura · Adaptación propia en dominio público',
         title: 'Confiar con todo el corazón',
         verse: '“Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia.” — Proverbios 3:5 (RV 1865)',
         paragraphs: [
           'La verdadera sabiduría comienza cuando dejamos de apoyarnos únicamente en nuestro propio cálculo. Reconocer a Dios en cada decisión diaria nos libra de la prisa y de la soberbia.',
           'Cuando le entregamos nuestros planes con humildad y obedecemos su palabra, Él endereza las veredas que a nosotros nos parecen confusas o torcidas.',
-          'Tómate un momento esta mañana para presentarle tus decisiones pendientes y pedirle un corazón dispuesto a seguir su dirección.'
+          'Tómate un momento hoy para presentarle tus decisiones pendientes y pedirle un corazón dispuesto a seguir su dirección.'
         ],
         license: 'Autor clásico (fallecido en 1714) — Dominio público.'
       },
       {
-        id: 'wesley',
-        short: 'Juan Wesley',
+        id: 'wesley-3',
+        short: 'Día 3 · Wesley',
         author: 'Juan Wesley (1703–1791)',
-        work: 'Reflexiones del Nuevo Testamento · Dominio público',
+        work: 'Reflexiones del Nuevo Testamento · Adaptación propia en dominio público',
         title: 'Una paz que guarda el corazón',
         verse: '“De nada estéis solícitos; sino que en todo dénse a conocer vuestras peticiones delante de Dios…” — Filipenses 4:6 (RV 1865)',
         paragraphs: [
@@ -578,6 +575,62 @@
           'Antes de responder con ansiedad a las noticias del día, detente a agradecer tres bendiciones presentes y encomienda el resto en oración.'
         ],
         license: 'Autor clásico (fallecido en 1791) — Dominio público.'
+      },
+      {
+        id: 'spurgeon-4',
+        short: 'Día 4 · Spurgeon',
+        author: 'Charles H. Spurgeon (1834–1892)',
+        work: 'Mañana y Tarde · Adaptación propia de temas en dominio público',
+        title: 'El amor que entrega lo más valioso',
+        verse: '“Porque de tal manera amó Dios al mundo, que haya dado a su Hijo unigénito…” — San Juan 3:16 (RV 1865)',
+        paragraphs: [
+          'El evangelio no comienza con lo que nosotros podemos ofrecerle a Dios, sino con lo que Dios, por pura misericordia, decidió entregar por nosotros.',
+          'La medida del amor divino no se calcula con palabras, sino en el don supremo del Hijo unigénito para que todo aquel que en Él creyere tenga vida eterna.',
+          'Si hoy dudas del cuidado de Dios, vuelve los ojos a este versículo sencillo y recuerda que su amor ya se demostró con hechos.'
+        ],
+        license: 'Obra original de Charles H. Spurgeon (fallecido en 1892) — Dominio público.'
+      },
+      {
+        id: 'henry-5',
+        short: 'Día 5 · Henry',
+        author: 'Matthew Henry (1662–1714)',
+        work: 'Meditaciones sobre la Escritura · Adaptación propia en dominio público',
+        title: 'Aguas de reposo en días ocupados',
+        verse: '“En lugares de delicados pastos me hará yacer: junto á aguas de reposo me pastoreará.” — Salmos 23:2 (RV 1865)',
+        paragraphs: [
+          'No siempre sabemos cuándo detenernos, por eso el buen Pastor nos conduce deliberadamente a espacios donde el alma puede recobrar el aliento.',
+          'Un tiempo breve de lectura pausada de la Escritura alimenta más el corazón que horas de distracción y ruido.',
+          'Aparta hoy unos minutos en silencio para leer un capítulo despacio y dejar que la Palabra serene tu espíritu.'
+        ],
+        license: 'Autor clásico (fallecido en 1714) — Dominio público.'
+      },
+      {
+        id: 'wesley-6',
+        short: 'Día 6 · Wesley',
+        author: 'Juan Wesley (1703–1791)',
+        work: 'Reflexiones del Nuevo Testamento · Adaptación propia en dominio público',
+        title: 'Lo que elegimos contemplar',
+        verse: '“Todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro… en esto pensad.” — Filipenses 4:8 (RV 1865)',
+        paragraphs: [
+          'Los pensamientos habituales terminan moldeando las palabras, los hábitos y el carácter. Pablo nos ofrece un filtro práctico para cuidar la mente.',
+          'Cuando nos enfocamos en lo verdadero, noble y justo, no negamos los problemas del mundo, pero sí impedimos que la amargura o el cinismo gobiernen el corazón.',
+          'Elige hoy una verdad de la Escritura y llévala contigo durante toda la jornada.'
+        ],
+        license: 'Autor clásico (fallecido en 1791) — Dominio público.'
+      },
+      {
+        id: 'spurgeon-7',
+        short: 'Día 7 · Spurgeon',
+        author: 'Charles H. Spurgeon (1834–1892)',
+        work: 'Mañana y Tarde · Adaptación propia de temas en dominio público',
+        title: 'Dos compañeros para todo el camino',
+        verse: '“Ciertamente el bien y la misericordia me seguirán todos los días de mi vida.” — Salmos 23:6 (RV 1865)',
+        paragraphs: [
+          'No se trata de una visita ocasional, sino de una compañía constante: el bien para proveernos y la misericordia para perdonarnos y sostenernos.',
+          'Detrás de cada etapa difícil y delante de cada puerta abierta, la fidelidad de Dios acompaña al creyente todos los días hasta morar en su casa.',
+          'Termina esta semana con gratitud: la gracia que te trajo hasta aquí es la misma que te acompañará mañana.'
+        ],
+        license: 'Obra original de Charles H. Spurgeon (fallecido en 1892) — Dominio público.'
       }
     ];
 
@@ -1262,7 +1315,19 @@
       { term: 'Redargüir', pos: 'verbo', def: 'En español clásico, reprender, exponer o corregir con argumentos o a la luz de la verdad.', ex: '“Porque sus obras no sean redargüidas” (San Juan 3:20).' },
       { term: 'Cayado', pos: 'sustantivo', def: 'Bastón curvo en la parte superior usado por los pastores para guiar y sostener al rebaño.', ex: '“Tu vara y tu cayado me infundirán aliento” (Salmos 23:4).' },
       { term: 'Sobrepujar', pos: 'verbo', def: 'Superar, exceder o ir más allá de un límite o comprensión.', ex: '“La paz de Dios, que sobrepuja todo entendimiento” (Filipenses 4:7).' },
-      { term: 'Hacimiento de gracias', pos: 'locución', def: 'Acción de agradecer, reconocer y celebrar un beneficio recibido.', ex: '“Por la oración, y el ruego, con hacimiento de gracias” (Filipenses 4:6).' }
+      { term: 'Hacimiento de gracias', pos: 'locución', def: 'Acción de agradecer, reconocer y celebrar un beneficio recibido.', ex: '“Por la oración, y el ruego, con hacimiento de gracias” (Filipenses 4:6).' },
+      { term: 'Yacer', pos: 'verbo', def: 'Estar tendido o descansando tranquilamente en un lugar.', ex: '“En lugares de delicados pastos me hará yacer” (Salmos 23:2).' },
+      { term: 'Ungir', pos: 'verbo', def: 'Aplicar aceite sobre la cabeza o el cuerpo como señal de honor, hospitalidad o consagración.', ex: '“Ungiste mi cabeza con aceite” (Salmos 23:5).' },
+      { term: 'Angustiador', pos: 'sustantivo', def: 'Enemigo o adversario que causa opresión, aflicción o estrechez.', ex: '“En presencia de mis angustiadores” (Salmos 23:5).' },
+      { term: 'Morar', pos: 'verbo', def: 'Habitar, residir o permanecer de manera estable en un lugar.', ex: '“Y en la casa de Jehová moraré por largos días” (Salmos 23:6).' },
+      { term: 'Creyere', pos: 'verbo (fut. subj.)', def: 'Forma clásica del español equivalente a “crea” o “llegue a creer”.', ex: '“Para que todo aquel que en él creyere, no se pierda” (San Juan 3:16, RV 1865).' },
+      { term: 'Aborrecer', pos: 'verbo', def: 'Rechazar intensamente o sentir aversión profunda hacia algo.', ex: '“Todo aquel que hace lo malo, aborrece la luz” (San Juan 3:20).' },
+      { term: 'Desamparar', pos: 'verbo', def: 'Abandonar, dejar solo o retirar el apoyo y la compañía.', ex: '“Misericordia y verdad no te desamparen” (Proverbios 3:3).' },
+      { term: 'Prudencia', pos: 'sustantivo', def: 'Buen juicio, sensatez o entendimiento propio para discernir cómo actuar.', ex: '“No estribes en tu prudencia” (Proverbios 3:5).' },
+      { term: 'Tuétano', pos: 'sustantivo', def: 'Médula o sustancia interior de los huesos; figura de vigor y salud profunda.', ex: '“Y tuétano á tus huesos” (Proverbios 3:8).' },
+      { term: 'Modestia', pos: 'sustantivo', def: 'En español bíblico clásico, mansedumbre, trato amable, equidad y paciencia ante los demás.', ex: '“Vuestra modestia sea conocida de todos los hombres” (Filipenses 4:5).' },
+      { term: 'Ruego', pos: 'sustantivo', def: 'Súplica humilde, petición encarecida dirigida a Dios con reverencia.', ex: '“Por la oración, y el ruego” (Filipenses 4:6).' },
+      { term: 'Afinar', pos: 'verbo', def: 'Purificar, probar al fuego o ajustar con precisión hasta alcanzar pureza y armonía.', ex: 'Inspirado en la imagen bíblica de la palabra probada y pura (Salmos 18:30).' }
     ];
 
     const GLOSARIO_DATA = [
@@ -1273,9 +1338,20 @@
       { term: 'Gracia', origin: 'Griego: charis', def: 'Favor inmerecido y gratuito de Dios hacia la humanidad, recibido por fe y no por mérito propio.' },
       { term: 'Justificación', origin: 'Griego: dikaiōsis', def: 'Acto por el cual Dios declara justa a una persona en virtud de la fe en Jesucristo.' },
       { term: 'Shalom (Paz)', origin: 'Hebreo: shalom', def: 'Bienestar integral, plenitud y armonía con Dios, con uno mismo y con los demás.' },
-      { term: 'Unigénito', origin: 'Griego: monogenēs', def: 'Hijo único y singular; resalta la relación irrepetible de Jesús con Dios el Padre (Juan 3:16).' }
+      { term: 'Unigénito', origin: 'Griego: monogenēs', def: 'Hijo único y singular; resalta la relación irrepetible de Jesús con Dios el Padre (Juan 3:16).' },
+      { term: 'Fe', origin: 'Hebreo: emunah · Griego: pistis', def: 'Confianza firme, fidelidad y dependencia viva en Dios y en sus promesas.' },
+      { term: 'Arrepentimiento', origin: 'Griego: metanoia', def: 'Cambio profundo de mente y corazón que se aparta del mal y se vuelve hacia Dios.' },
+      { term: 'Salvación', origin: 'Hebreo: yeshuah · Griego: sōtēria', def: 'Rescate, liberación y restauración completa otorgada por Dios mediante Jesucristo.' },
+      { term: 'Evangelio', origin: 'Griego: euangelion', def: 'Literalmente “buena noticia”: el anuncio de la obra salvadora de Jesucristo.' },
+      { term: 'Propiciación', origin: 'Griego: hilastērion', def: 'Sacrificio que satisface la justicia divina y reconcilia al pecador con Dios.' },
+      { term: 'Reconciliación', origin: 'Griego: katallagē', def: 'Restauración de una relación rota entre Dios y el ser humano por medio de Cristo.' },
+      { term: 'Gloria', origin: 'Hebreo: kabod · Griego: doxa', def: 'Peso, esplendor, majestad y manifestación visible de la presencia de Dios.' },
+      { term: 'Sabiduría', origin: 'Hebreo: chokmah · Griego: sophia', def: 'Habilidad espiritual y práctica para vivir conforme al orden y la verdad de Dios.' },
+      { term: 'Temor de Jehová', origin: 'Hebreo: yir’at YHWH', def: 'Reverencia profunda, asombro y respeto obediente hacia Dios; no miedo servil.' },
+      { term: 'Consolador', origin: 'Griego: paraklētos', def: 'El que camina al lado para ayudar, guiar y consolar; título del Espíritu Santo.' },
+      { term: 'Oración', origin: 'Griego: proseuchē', def: 'Diálogo confiado con Dios que une alabanza, confesión, gratitud y súplica.' },
+      { term: 'Esperanza', origin: 'Griego: elpis', def: 'Expectativa segura y firme en lo que Dios ha prometido, más allá de las circunstancias.' }
     ];
-
 
     function openDrawer() {
       document.getElementById('sidebar-backdrop').classList.remove('hidden');
